@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="224" viewBox="0 0 440 224" role="img" aria-label="Most Used Languages">
+  <defs>
+    <clipPath id="cardClipL">
+      <rect x="1" y="1" width="438" height="222" rx="12"/>
+    </clipPath>
+    <clipPath id="barClip">
+      <rect x="24" y="62" width="392" height="10" rx="5"/>
+    </clipPath>
+    <linearGradient id="barShimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sheenGradL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f5f5f4" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .bg { fill: #0c0a09; stroke: #292524; stroke-width: 1; }
+    .title { font: 600 15.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f59e0b; letter-spacing: -0.2px; }
+    .sub { font: 500 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #a8a29e; }
+    .lname { font: 500 11.8px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f5f5f4; }
+    .lpct { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #a8a29e; font-variant-numeric: tabular-nums; }
+
+    .runner {
+      fill: none;
+      stroke: #d97706;
+      stroke-width: 1.5;
+      stroke-dasharray: 98 1206;
+      stroke-linecap: round;
+      animation: traceFrame 9s -4.5s linear infinite;
+      opacity: 0.75;
+    }
+    .sheen { animation: sweepSheen 8.5s -2.5s ease-in-out infinite; }
+    .bar-pass { animation: barGlint 5.5s ease-in-out infinite; }
+    .seg {
+      transform-box: fill-box;
+      transform-origin: left center;
+      transform: scaleX(0);
+      animation: growX 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .lrow { opacity: 0; transform: translateY(6px); animation: riseIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .lfill {
+      transform-box: fill-box;
+      transform-origin: left center;
+      transform: scaleX(0);
+      animation: growX 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .orbit-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: spinCW 8s linear infinite;
+    }
+
+    @keyframes traceFrame { from { stroke-dashoffset: 1304; } to { stroke-dashoffset: 0; } }
+    @keyframes sweepSheen {
+      0%, 20% { transform: translateX(-180px) skewX(-18deg); opacity: 0; }
+      40% { opacity: 1; }
+      65%, 100% { transform: translateX(620px) skewX(-18deg); opacity: 0; }
+    }
+    @keyframes barGlint {
+      0%, 25% { transform: translateX(-110px); opacity: 0; }
+      50% { opacity: 1; }
+      75%, 100% { transform: translateX(502px); opacity: 0; }
+    }
+    @keyframes growX { to { transform: scaleX(1); } }
+    @keyframes riseIn { to { opacity: 1; transform: translateY(0); } }
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .runner, .sheen, .bar-pass, .orbit-dot { animation: none; }
+      .seg, .lfill { transform: scaleX(1); animation: none; }
+      .lrow { opacity: 1; transform: none; animation: none; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="438" height="222" rx="12" class="bg"/>
+  <g clip-path="url(#cardClipL)">
+    <rect class="sheen" x="0" y="-20" width="120" height="264" fill="url(#sheenGradL)"/>
+  </g>
+  <rect x="1" y="1" width="438" height="222" rx="12" class="runner"/>
+
+  <text x="24" y="34" class="title">Most Used Languages</text>
+  <text x="24" y="49" class="sub">15 repositories  ·  weighted by bytes</text>
+
+  <!-- Subtle spinning reticle -->
+  <g transform="translate(406, 30)">
+    <circle r="8" fill="none" stroke="#292524" stroke-width="1"/>
+    <g class="orbit-dot">
+      <circle cx="0" cy="-8" r="2" fill="#f59e0b"/>
+    </g>
+    <circle r="2" fill="#d97706"/>
+  </g>
+
+  <!-- Stacked composition bar with glint pass -->
+  <g clip-path="url(#barClip)">
+    <rect x="24" y="62" width="392" height="10" fill="#141210"/>
+    <rect class="seg" style="animation-delay:0.10s" x="24.00" y="62" width="204.86" height="10" fill="#3b82f6"/><rect class="seg" style="animation-delay:0.20s" x="228.86" y="62" width="115.09" height="10" fill="#eab308"/><rect class="seg" style="animation-delay:0.30s" x="343.95" y="62" width="38.26" height="10" fill="#facc15"/><rect class="seg" style="animation-delay:0.40s" x="382.21" y="62" width="21.05" height="10" fill="#a855f7"/><rect class="seg" style="animation-delay:0.50s" x="403.26" y="62" width="6.00" height="10" fill="#f43f5e"/><rect class="seg" style="animation-delay:0.60s" x="409.26" y="62" width="6.74" height="10" fill="#f97316"/>
+    <rect class="bar-pass" x="24" y="62" width="90" height="10" fill="url(#barShimmer)"/>
+  </g>
+
+  <!-- Detailed rows -->
+  
+    <g class="lrow" style="animation-delay:0.18s">
+      <circle cx="29" cy="93" r="4" fill="#3b82f6"/>
+      <text x="41" y="97" class="lname">TypeScript</text>
+      <rect x="136" y="89.5" width="212" height="6" rx="3" fill="#141210" stroke="#292524" stroke-width="0.6"/>
+      <rect class="lfill" style="animation-delay:0.33s" x="136" y="89.5" width="110.8" height="6" rx="3" fill="#3b82f6"/>
+      <text x="416" y="97" text-anchor="end" class="lpct">52.26%</text>
+    </g>
+    <g class="lrow" style="animation-delay:0.28s">
+      <circle cx="29" cy="113" r="4" fill="#eab308"/>
+      <text x="41" y="117" class="lname">Python</text>
+      <rect x="136" y="109.5" width="212" height="6" rx="3" fill="#141210" stroke="#292524" stroke-width="0.6"/>
+      <rect class="lfill" style="animation-delay:0.43s" x="136" y="109.5" width="62.2" height="6" rx="3" fill="#eab308"/>
+      <text x="416" y="117" text-anchor="end" class="lpct">29.36%</text>
+    </g>
+    <g class="lrow" style="animation-delay:0.38s">
+      <circle cx="29" cy="133" r="4" fill="#facc15"/>
+      <text x="41" y="137" class="lname">JavaScript</text>
+      <rect x="136" y="129.5" width="212" height="6" rx="3" fill="#141210" stroke="#292524" stroke-width="0.6"/>
+      <rect class="lfill" style="animation-delay:0.53s" x="136" y="129.5" width="20.7" height="6" rx="3" fill="#facc15"/>
+      <text x="416" y="137" text-anchor="end" class="lpct">9.76%</text>
+    </g>
+    <g class="lrow" style="animation-delay:0.48s">
+      <circle cx="29" cy="153" r="4" fill="#a855f7"/>
+      <text x="41" y="157" class="lname">CSS</text>
+      <rect x="136" y="149.5" width="212" height="6" rx="3" fill="#141210" stroke="#292524" stroke-width="0.6"/>
+      <rect class="lfill" style="animation-delay:0.63s" x="136" y="149.5" width="11.4" height="6" rx="3" fill="#a855f7"/>
+      <text x="416" y="157" text-anchor="end" class="lpct">5.37%</text>
+    </g>
+    <g class="lrow" style="animation-delay:0.58s">
+      <circle cx="29" cy="173" r="4" fill="#f43f5e"/>
+      <text x="41" y="177" class="lname">C++</text>
+      <rect x="136" y="169.5" width="212" height="6" rx="3" fill="#141210" stroke="#292524" stroke-width="0.6"/>
+      <rect class="lfill" style="animation-delay:0.73s" x="136" y="169.5" width="4.0" height="6" rx="3" fill="#f43f5e"/>
+      <text x="416" y="177" text-anchor="end" class="lpct">1.53%</text>
+    </g>
+    <g class="lrow" style="animation-delay:0.68s">
+      <circle cx="29" cy="193" r="4" fill="#f97316"/>
+      <text x="41" y="197" class="lname">HTML</text>
+      <rect x="136" y="189.5" width="212" height="6" rx="3" fill="#141210" stroke="#292524" stroke-width="0.6"/>
+      <rect class="lfill" style="animation-delay:0.83s" x="136" y="189.5" width="4.0" height="6" rx="3" fill="#f97316"/>
+      <text x="416" y="197" text-anchor="end" class="lpct">0.84%</text>
+    </g>
+</svg>

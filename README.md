@@ -75,8 +75,10 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=lizzz-dev&show_icons=true&hide_border=true&bg_color=0c0a09&title_color=d97706&icon_color=d97706&text_color=f5f5f4" alt="Leeza's GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lizzz-dev&layout=compact&hide_border=true&bg_color=0c0a09&title_color=d97706&text_color=f5f5f4" alt="Top Languages" height="165" />
+<img src="./assets/github-stats.svg" alt="Leeza Nawaz GitHub Stats" width="51%" />
+<img src="./assets/top-languages.svg" alt="Most Used Languages" width="46%" />
+<br />
+<img src="./assets/commit-wave.svg" alt="12-Month Commit Velocity" width="98%" />
 
 </div>
 

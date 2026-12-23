@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="172" viewBox="0 0 950 172" role="img" aria-label="12-Month Commit Velocity">
+  <defs>
+    <linearGradient id="waveFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="scanGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="plotClip">
+      <rect x="44" y="52" width="874" height="90"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .bg { fill: #0c0a09; stroke: #292524; stroke-width: 1; }
+    .title { font: 600 14.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f59e0b; letter-spacing: -0.2px; }
+    .meta { font: 500 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #a8a29e; font-variant-numeric: tabular-nums; }
+    .metaVal { fill: #f5f5f4; font-weight: 600; }
+    .axis { font: 500 9.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #57534e; }
+    .peakLbl { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #f59e0b; }
+
+    .runner {
+      fill: none;
+      stroke: #d97706;
+      stroke-width: 1.5;
+      stroke-dasharray: 145 2075;
+      stroke-linecap: round;
+      animation: traceFrame 11s linear infinite;
+      opacity: 0.7;
+    }
+    .wave-line {
+      fill: none;
+      stroke: #f59e0b;
+      stroke-width: 2.3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 1120;
+      stroke-dashoffset: 1120;
+      animation: drawWave 2.1s 0.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .wave-area {
+      opacity: 0;
+      animation: fadeIn 1.4s 0.45s ease-out forwards;
+    }
+    .dot {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      transform: scale(0.3);
+      animation: popIn 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+    .scanner {
+      animation: scanX 10s ease-in-out infinite alternate;
+    }
+
+    @keyframes traceFrame { from { stroke-dashoffset: 2220; } to { stroke-dashoffset: 0; } }
+    @keyframes drawWave { to { stroke-dashoffset: 0; } }
+    @keyframes fadeIn { to { opacity: 1; } }
+    @keyframes popIn { to { opacity: 1; transform: scale(1); } }
+    @keyframes scanX {
+      from { transform: translateX(0px); }
+      to { transform: translateX(834px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .runner, .scanner { animation: none; }
+      .wave-line { stroke-dashoffset: 0; animation: none; }
+      .wave-area, .dot { opacity: 1; transform: none; animation: none; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="948" height="170" rx="12" class="bg"/>
+  <rect x="1" y="1" width="948" height="170" rx="12" class="runner"/>
+
+  <text x="24" y="31" class="title">Commit Velocity</text>
+  <text x="24" y="46" class="meta">12-month public commit activity</text>
+
+  <text x="922" y="35" text-anchor="end" class="meta">
+    Total <tspan class="metaVal">209</tspan>
+    &#160;&#160;Peak <tspan class="metaVal">93/mo</tspan>
+    &#160;&#160;Active <tspan class="metaVal">8/12 mo</tspan>
+  </text>
+
+  <line x1="44" y1="138.0" x2="918" y2="138.0" stroke="#292524" stroke-width="0.7" stroke-dasharray="3 4"/><text x="36" y="141.5" text-anchor="end" class="axis">0</text><line x1="44" y1="112.7" x2="918" y2="112.7" stroke="#292524" stroke-width="0.7" stroke-dasharray="3 4"/><text x="36" y="116.2" text-anchor="end" class="axis">40</text><line x1="44" y1="87.3" x2="918" y2="87.3" stroke="#292524" stroke-width="0.7" stroke-dasharray="3 4"/><text x="36" y="90.8" text-anchor="end" class="axis">80</text><line x1="44" y1="62.0" x2="918" y2="62.0" stroke="#292524" stroke-width="0.7" stroke-dasharray="3 4"/><text x="36" y="65.5" text-anchor="end" class="axis">120</text>
+
+  <g clip-path="url(#plotClip)">
+    <rect class="scanner" x="44" y="56" width="40" height="86" fill="url(#scanGlow)"/>
+    <line class="scanner" x1="64" y1="56" x2="64" y2="138" stroke="#f59e0b" stroke-width="0.9" opacity="0.45"/>
+  </g>
+
+  <path d="M 44.0 138.0 C 57.2 138.0, 97.0 138.0, 123.5 138.0 C 149.9 138.0, 176.4 138.0, 202.9 138.0 C 229.4 138.0, 255.9 139.1, 282.4 138.0 C 308.8 136.9, 335.3 132.7, 361.8 131.7 C 388.3 130.6, 414.8 131.5, 441.3 131.7 C 467.8 131.9, 494.2 132.8, 520.7 132.9 C 547.2 133.0, 573.7 134.6, 600.2 132.3 C 626.7 130.0, 653.2 127.9, 679.6 119.0 C 706.1 110.1, 732.6 78.5, 759.1 79.1 C 785.6 79.7, 812.1 115.6, 838.5 122.8 C 865.0 130.0, 904.8 122.3, 918.0 122.2 L 918.0 138.0 L 44.0 138.0 Z" fill="url(#waveFill)" class="wave-area"/>
+  <path d="M 44.0 138.0 C 57.2 138.0, 97.0 138.0, 123.5 138.0 C 149.9 138.0, 176.4 138.0, 202.9 138.0 C 229.4 138.0, 255.9 139.1, 282.4 138.0 C 308.8 136.9, 335.3 132.7, 361.8 131.7 C 388.3 130.6, 414.8 131.5, 441.3 131.7 C 467.8 131.9, 494.2 132.8, 520.7 132.9 C 547.2 133.0, 573.7 134.6, 600.2 132.3 C 626.7 130.0, 653.2 127.9, 679.6 119.0 C 706.1 110.1, 732.6 78.5, 759.1 79.1 C 785.6 79.7, 812.1 115.6, 838.5 122.8 C 865.0 130.0, 904.8 122.3, 918.0 122.2" class="wave-line"/>
+
+  <!-- Traveling amber pulse riding the exact commit curve -->
+  <circle r="3.6" fill="#fffbeb" stroke="#d97706" stroke-width="1.6">
+    <animateMotion dur="7.5s" repeatCount="indefinite" path="M 44.0 138.0 C 57.2 138.0, 97.0 138.0, 123.5 138.0 C 149.9 138.0, 176.4 138.0, 202.9 138.0 C 229.4 138.0, 255.9 139.1, 282.4 138.0 C 308.8 136.9, 335.3 132.7, 361.8 131.7 C 388.3 130.6, 414.8 131.5, 441.3 131.7 C 467.8 131.9, 494.2 132.8, 520.7 132.9 C 547.2 133.0, 573.7 134.6, 600.2 132.3 C 626.7 130.0, 653.2 127.9, 679.6 119.0 C 706.1 110.1, 732.6 78.5, 759.1 79.1 C 785.6 79.7, 812.1 115.6, 838.5 122.8 C 865.0 130.0, 904.8 122.3, 918.0 122.2"/>
+  </circle>
+
+  <g class="dot" style="animation-delay:0.15s"><circle cx="44.0" cy="138.0" r="2.0" fill="#57534e" stroke="#0c0a09" stroke-width="1.5"/></g><g class="dot" style="animation-delay:0.26s"><circle cx="123.5" cy="138.0" r="2.0" fill="#57534e" stroke="#0c0a09" stroke-width="1.5"/></g><g class="dot" style="animation-delay:0.37s"><circle cx="202.9" cy="138.0" r="2.0" fill="#57534e" stroke="#0c0a09" stroke-width="1.5"/></g><g class="dot" style="animation-delay:0.48s"><circle cx="282.4" cy="138.0" r="2.0" fill="#57534e" stroke="#0c0a09" stroke-width="1.5"/></g><g class="dot" style="animation-delay:0.59s"><circle cx="361.8" cy="131.7" r="3.1" fill="#d97706" stroke="#0c0a09" stroke-width="1.5"/></g><g class="dot" style="animation-delay:0.70s"><circle cx="441.3" cy="131.7" r="3.1" fill="#d97706" stroke="#0c0a09" stroke-width="1.5"/></g><g class="dot" style="animation-delay:0.81s"><circle cx="520.7" cy="132.9" r="3.1" fill="#d97706" stroke="#0c0a09" stroke-width="1.5"/></g><g class="dot" style="animation-delay:0.92s"><circle cx="600.2" cy="132.3" r="3.1" fill="#d97706" stroke="#0c0a09" stroke-width="1.5"/></g><g class="dot" style="animation-delay:1.03s"><circle cx="679.6" cy="119.0" r="3.1" fill="#d97706" stroke="#0c0a09" stroke-width="1.5"/></g><g class="dot" style="animation-delay:1.14s"><circle cx="759.1" cy="79.1" r="4.2" fill="#f59e0b" stroke="#0c0a09" stroke-width="1.5"/><text x="759.1" y="70.1" text-anchor="middle" class="peakLbl">93</text></g><g class="dot" style="animation-delay:1.25s"><circle cx="838.5" cy="122.8" r="3.1" fill="#d97706" stroke="#0c0a09" stroke-width="1.5"/></g><g class="dot" style="animation-delay:1.36s"><circle cx="918.0" cy="122.2" r="3.1" fill="#d97706" stroke="#0c0a09" stroke-width="1.5"/></g>
+  <text x="44.0" y="160" text-anchor="middle" class="axis">Jan</text><text x="123.5" y="160" text-anchor="middle" class="axis">Feb</text><text x="202.9" y="160" text-anchor="middle" class="axis">Mar</text><text x="282.4" y="160" text-anchor="middle" class="axis">Apr</text><text x="361.8" y="160" text-anchor="middle" class="axis">May</text><text x="441.3" y="160" text-anchor="middle" class="axis">Jun</text><text x="520.7" y="160" text-anchor="middle" class="axis">Jul</text><text x="600.2" y="160" text-anchor="middle" class="axis">Aug</text><text x="679.6" y="160" text-anchor="middle" class="axis">Sep</text><text x="759.1" y="160" text-anchor="middle" class="axis">Oct</text><text x="838.5" y="160" text-anchor="middle" class="axis">Nov</text><text x="918.0" y="160" text-anchor="middle" class="axis">Dec</text>
+</svg>
