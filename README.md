@@ -75,8 +75,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=lizzz-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0c0a09&title_color=d97706&icon_color=d97706&text_color=f5f5f4" alt="Leeza's GitHub Stats" height="165" />
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=lizzz-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0c0a09&title_color=d97706&text_color=f5f5f4" alt="Top Languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=lizzz-dev&show_icons=true&hide_border=true&bg_color=0c0a09&title_color=d97706&icon_color=d97706&text_color=f5f5f4" alt="Leeza's GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lizzz-dev&layout=compact&hide_border=true&bg_color=0c0a09&title_color=d97706&text_color=f5f5f4" alt="Top Languages" height="165" />
 
 </div>
 
