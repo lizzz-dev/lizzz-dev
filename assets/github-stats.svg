@@ -126,7 +126,7 @@
         <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm0 6v4l3 2" fill="none" stroke="#d97706" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
       <text x="46" y="70" class="label">Commits (12M)</text>
-      <text x="272" y="70" text-anchor="end" class="value">250</text>
+      <text x="272" y="70" text-anchor="end" class="value">254</text>
       <line x1="24" y1="80" x2="272" y2="80" stroke="#292524" stroke-width="0.7" opacity="0.65"/>
     </g>
     <g class="row" style="animation-delay:0.18s">
@@ -134,7 +134,7 @@
         <path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM18 9a9 9 0 0 1-9 9" fill="none" stroke="#d97706" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
       <text x="46" y="99" class="label">Pull Requests</text>
-      <text x="272" y="99" text-anchor="end" class="value">11</text>
+      <text x="272" y="99" text-anchor="end" class="value">13</text>
       <line x1="24" y1="109" x2="272" y2="109" stroke="#292524" stroke-width="0.7" opacity="0.65"/>
     </g>
     <g class="row" style="animation-delay:0.28s">

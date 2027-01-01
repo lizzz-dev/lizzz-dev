@@ -98,7 +98,7 @@
   <!-- Stacked composition bar with glint pass -->
   <g clip-path="url(#barClip)">
     <rect x="24" y="62" width="392" height="10" fill="#141210"/>
-    <rect class="seg" style="animation-delay:0.10s" x="24.00" y="62" width="225.45" height="10" fill="#3b82f6"/><rect class="seg" style="animation-delay:0.20s" x="249.45" y="62" width="116.61" height="10" fill="#eab308"/><rect class="seg" style="animation-delay:0.30s" x="366.06" y="62" width="25.33" height="10" fill="#facc15"/><rect class="seg" style="animation-delay:0.40s" x="391.39" y="62" width="15.68" height="10" fill="#a855f7"/><rect class="seg" style="animation-delay:0.50s" x="407.07" y="62" width="5.36" height="10" fill="#f43f5e"/><rect class="seg" style="animation-delay:0.60s" x="412.43" y="62" width="3.57" height="10" fill="#06b6d4"/>
+    <rect class="seg" style="animation-delay:0.10s" x="24.00" y="62" width="222.72" height="10" fill="#3b82f6"/><rect class="seg" style="animation-delay:0.20s" x="246.72" y="62" width="119.95" height="10" fill="#eab308"/><rect class="seg" style="animation-delay:0.30s" x="366.67" y="62" width="25.02" height="10" fill="#facc15"/><rect class="seg" style="animation-delay:0.40s" x="391.68" y="62" width="15.49" height="10" fill="#a855f7"/><rect class="seg" style="animation-delay:0.50s" x="407.18" y="62" width="5.30" height="10" fill="#f43f5e"/><rect class="seg" style="animation-delay:0.60s" x="412.48" y="62" width="3.52" height="10" fill="#06b6d4"/>
     <rect class="bar-pass" x="24" y="62" width="90" height="10" fill="url(#barShimmer)"/>
   </g>
 
@@ -108,42 +108,42 @@
       <circle cx="29" cy="93" r="4" fill="#3b82f6"/>
       <text x="41" y="97" class="lname">TypeScript</text>
       <rect x="136" y="89.5" width="212" height="6" rx="3" fill="#141210" stroke="#292524" stroke-width="0.6"/>
-      <rect class="lfill" style="animation-delay:0.33s" x="136" y="89.5" width="121.9" height="6" rx="3" fill="#3b82f6"/>
-      <text x="416" y="97" text-anchor="end" class="lpct">57.51%</text>
+      <rect class="lfill" style="animation-delay:0.33s" x="136" y="89.5" width="120.5" height="6" rx="3" fill="#3b82f6"/>
+      <text x="416" y="97" text-anchor="end" class="lpct">56.82%</text>
     </g>
     <g class="lrow" style="animation-delay:0.28s">
       <circle cx="29" cy="113" r="4" fill="#eab308"/>
       <text x="41" y="117" class="lname">Python</text>
       <rect x="136" y="109.5" width="212" height="6" rx="3" fill="#141210" stroke="#292524" stroke-width="0.6"/>
-      <rect class="lfill" style="animation-delay:0.43s" x="136" y="109.5" width="63.1" height="6" rx="3" fill="#eab308"/>
-      <text x="416" y="117" text-anchor="end" class="lpct">29.75%</text>
+      <rect class="lfill" style="animation-delay:0.43s" x="136" y="109.5" width="64.9" height="6" rx="3" fill="#eab308"/>
+      <text x="416" y="117" text-anchor="end" class="lpct">30.60%</text>
     </g>
     <g class="lrow" style="animation-delay:0.38s">
       <circle cx="29" cy="133" r="4" fill="#facc15"/>
       <text x="41" y="137" class="lname">JavaScript</text>
       <rect x="136" y="129.5" width="212" height="6" rx="3" fill="#141210" stroke="#292524" stroke-width="0.6"/>
-      <rect class="lfill" style="animation-delay:0.53s" x="136" y="129.5" width="13.7" height="6" rx="3" fill="#facc15"/>
-      <text x="416" y="137" text-anchor="end" class="lpct">6.46%</text>
+      <rect class="lfill" style="animation-delay:0.53s" x="136" y="129.5" width="13.5" height="6" rx="3" fill="#facc15"/>
+      <text x="416" y="137" text-anchor="end" class="lpct">6.38%</text>
     </g>
     <g class="lrow" style="animation-delay:0.48s">
       <circle cx="29" cy="153" r="4" fill="#a855f7"/>
       <text x="41" y="157" class="lname">CSS</text>
       <rect x="136" y="149.5" width="212" height="6" rx="3" fill="#141210" stroke="#292524" stroke-width="0.6"/>
-      <rect class="lfill" style="animation-delay:0.63s" x="136" y="149.5" width="8.5" height="6" rx="3" fill="#a855f7"/>
-      <text x="416" y="157" text-anchor="end" class="lpct">4.00%</text>
+      <rect class="lfill" style="animation-delay:0.63s" x="136" y="149.5" width="8.4" height="6" rx="3" fill="#a855f7"/>
+      <text x="416" y="157" text-anchor="end" class="lpct">3.95%</text>
     </g>
     <g class="lrow" style="animation-delay:0.58s">
       <circle cx="29" cy="173" r="4" fill="#f43f5e"/>
       <text x="41" y="177" class="lname">C++</text>
       <rect x="136" y="169.5" width="212" height="6" rx="3" fill="#141210" stroke="#292524" stroke-width="0.6"/>
       <rect class="lfill" style="animation-delay:0.73s" x="136" y="169.5" width="4.0" height="6" rx="3" fill="#f43f5e"/>
-      <text x="416" y="177" text-anchor="end" class="lpct">1.37%</text>
+      <text x="416" y="177" text-anchor="end" class="lpct">1.35%</text>
     </g>
     <g class="lrow" style="animation-delay:0.68s">
       <circle cx="29" cy="193" r="4" fill="#06b6d4"/>
       <text x="41" y="197" class="lname">PLpgSQL</text>
       <rect x="136" y="189.5" width="212" height="6" rx="3" fill="#141210" stroke="#292524" stroke-width="0.6"/>
       <rect class="lfill" style="animation-delay:0.83s" x="136" y="189.5" width="4.0" height="6" rx="3" fill="#06b6d4"/>
-      <text x="416" y="197" text-anchor="end" class="lpct">0.42%</text>
+      <text x="416" y="197" text-anchor="end" class="lpct">0.41%</text>
     </g>
 </svg>
